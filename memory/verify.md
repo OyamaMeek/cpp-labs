@@ -1,5 +1,10 @@
 # 完成标准
 
+## 2026-11-28：第 8 题字符计数
+
+- 题目样例按原有格式分别输出 4、4、8；验证大小写、前后空白、空行、无末尾换行、长行与第一行边界。
+- 运行 C17 严格警告编译、UndefinedBehaviorSanitizer、全仓库 pytest 和 `git diff --check`。
+
 ## 2026-11-21：洛谷 P5727
 
 - C17 严格警告和 UndefinedBehaviorSanitizer 编译真实程序；修复前空输入已报告下标 120 越界。
